@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="100dp"
+        android:layout_marginTop="90dp"
+        android:text="Tic Tac Toe"
+        android:textColor="@color/teal_700"
+        android:textSize="40dp" />
+
+    <LinearLayout
+        android:layout_width="368dp"
+        android:layout_height="94dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="200dp"
+        android:layout_marginRight="20dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/button"
+            android:layout_width="106dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:text=""
+            android:textColor="#03A9F4"
+            android:textSize="34dp" />
+
+        <Button
+            android:id="@+id/button2"
+            android:layout_width="112dp"
+            android:layout_height="71dp"
+            android:layout_marginLeft="10dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:text=""
+            android:textColor="#03A9F4"
+            android:textSize="34dp" />
+
+        <Button
+            android:id="@+id/button3"
+            android:layout_width="112dp"
+            android:layout_height="71dp"
+            android:layout_marginLeft="10dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:text=""
+            android:textColor="#03A9F4"
+            android:textSize="34dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="368dp"
+        android:layout_height="94dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="300dp"
+        android:layout_marginRight="20dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/button4"
+            android:layout_width="100dp"
+            android:layout_height="75dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:text=""
+            android:textColor="#03A9F4"
+            android:textSize="34dp" />
+
+        <Button
+            android:id="@+id/button5"
+            android:layout_width="112dp"
+            android:layout_height="71dp"
+            android:layout_marginLeft="10dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:text=""
+            android:textColor="#03A9F4"
+            android:textSize="34dp" />
+
+        <Button
+            android:id="@+id/button6"
+            android:layout_width="112dp"
+            android:layout_height="71dp"
+            android:layout_marginLeft="10dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:text=""
+            android:textColor="#03A9F4"
+            android:textSize="34dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="368dp"
+        android:layout_height="94dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="400dp"
+        android:layout_marginRight="20dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/button7"
+            android:layout_width="106dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:text=""
+            android:textColor="#03A9F4"
+            android:textSize="34dp" />
+
+        <Button
+            android:id="@+id/button8"
+            android:layout_width="112dp"
+            android:layout_height="71dp"
+            android:layout_marginLeft="10dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:text=""
+            android:textColor="#03A9F4"
+            android:textSize="34dp" />
+
+        <Button
+            android:id="@+id/button9"
+            android:layout_width="112dp"
+            android:layout_height="71dp"
+            android:layout_marginLeft="10dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/white"
+            android:text=""
+            android:textColor="#03A9F4"
+            android:textSize="34dp" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/restart"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="120dp"
+        android:layout_marginTop="550dp"
+        android:backgroundTint="#018723"
+        android:text="Restart" />
+
+</RelativeLayout>
